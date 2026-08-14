@@ -1,0 +1,13 @@
+{
+  "id": "passive-tech-economist",
+  "name": "Passive technology economist",
+  "source_type": "manual",
+  "source_note": "Stress-test persona authored from the role requirements",
+  "traits": {
+    "career_situation": "Currently employed as an economist at a technology company",
+    "education": "PhD in Economics",
+    "experience": "Seven years designing marketplace experiments and advising product teams",
+    "fit": "Meets required and preferred qualifications",
+    "decision_style": "Would move only for clear scope, compensation, flexibility, and decision authority"
+  }
+}

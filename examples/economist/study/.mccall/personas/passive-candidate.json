@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-08-14T11:49:36.924297+00:00",
+  "id": "passive-candidate",
+  "name": "Passive candidate",
+  "source_note": "McCall broad-panel preset; not observed applicant data",
+  "source_type": "synthetic",
+  "traits": {
+    "career_situation": "Employed and not actively searching",
+    "decision_style": "Applies only when compensation, scope, and flexibility are compelling and credible",
+    "fit": "Likely qualified"
+  }
+}

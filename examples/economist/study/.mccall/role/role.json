@@ -1,0 +1,23 @@
+{
+  "compensation": "$155,000\u2013$205,000 base salary",
+  "id": "applied-economist",
+  "location": "United States remote; quarterly travel",
+  "mission": "Improve product and policy decisions with credible causal evidence",
+  "preferred_qualifications": [
+    "PhD in economics or a related quantitative field",
+    "Marketplace or technology experience"
+  ],
+  "required_qualifications": [
+    "Graduate training or equivalent applied research experience",
+    "Causal inference and statistical programming",
+    "Clear written communication"
+  ],
+  "responsibilities": [
+    "Design experiments and quasi-experimental studies",
+    "Analyze marketplace and product data",
+    "Explain findings to product leaders"
+  ],
+  "success_after_six_months": "Ship one decision-changing study and establish a reusable measurement design",
+  "title": "Applied Economist",
+  "updated_at": "2026-08-14T11:49:36.875834+00:00"
+}

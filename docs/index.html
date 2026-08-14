@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A worked tutorial for testing and revising an economist job post with McCall and EDSL.">
+  <title>Expected Parrot | Test a job post with McCall</title>
+  <style>
+    :root{--ink:#18201b;--muted:#617068;--paper:#f5f7f5;--panel:#fff;--line:#dce5df;--green:#247b4b;--dark:#173f2b;--soft:#edf6f0;--gold:#d99a22;--gold-bg:#fff7df;--red:#a6453f;--red-bg:#fff1ef;--blue:#34769b;--code:#17221b;--sidebar:286px;--measure:790px;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 var(--sans)}#progress{position:fixed;z-index:30;inset:0 auto auto 0;width:0;height:4px;background:var(--gold)}
+    nav{position:fixed;inset:0 auto 0 0;width:var(--sidebar);overflow:auto;padding:28px 24px 42px;color:#eaf4ed;background:var(--dark)}nav .brand{display:block;margin-bottom:24px;padding:12px;color:var(--ink);background:#fff;border-radius:9px;text-decoration:none}.brand strong{display:block;font:700 21px/1.1 var(--serif)}.brand small{display:block;margin-top:5px;color:var(--green);font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}nav .title{margin:0 8px 23px;font:600 20px/1.3 var(--serif)}nav .part{margin:21px 8px 6px;color:#a8d7b9;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}nav>a:not(.brand){display:block;padding:5px 8px;color:#d7eadc;font-size:13px;text-decoration:none;border-radius:5px}nav>a:not(.brand):hover{color:#fff;background:#28603f}.nav-toggle{display:none;width:100%;margin-bottom:12px;padding:9px;border:1px solid #568067;border-radius:6px;color:#fff;background:transparent;text-align:left}
+    main{margin-left:var(--sidebar)}article{max-width:960px;min-height:100vh;margin:auto;padding:54px 60px 110px;background:var(--panel);box-shadow:0 0 0 1px rgba(0,0,0,.025)}header{padding:46px 0 50px;border-bottom:3px solid var(--green)}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1,h2,h3{font-family:var(--serif);line-height:1.25}h1{max-width:780px;margin:13px 0 18px;font-size:clamp(43px,7vw,68px);letter-spacing:-.035em}h2{margin:75px 0 22px;padding:10px 0;color:var(--green);font-size:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}h3{margin:36px 0 10px;font-size:22px}.dek{max-width:750px;margin:0;color:var(--muted);font:21px/1.5 var(--serif)}.meta{display:flex;flex-wrap:wrap;gap:9px 22px;margin-top:26px;color:var(--muted);font-size:13px}
+    p,ul,ol,pre,table,.callout,.post,details{max-width:var(--measure)}a{color:var(--green)}li::marker{color:var(--green)}code{padding:.14em .35em;background:#eef3ef;border-radius:4px;font:88% var(--mono)}pre{position:relative;overflow:auto;margin:18px 0 26px;padding:20px 58px 20px 22px;color:#deebe2;background:var(--code);border-left:4px solid var(--green);border-radius:8px;font:13px/1.58 var(--mono);white-space:pre-wrap}pre code{padding:0;color:inherit;background:none}.output{border-left-color:#7d9083;background:#26372c}.copy{position:absolute;top:10px;right:10px;padding:5px 8px;color:#d8ebe0;background:#344a3b;border:0;border-radius:5px;font:11px var(--sans);cursor:pointer}.copy:hover{background:var(--green)}.tok-program{color:#f3d37a;font-weight:750}.tok-command{color:#9ed7f5}.tok-option{color:#d9a7ee}.tok-value{color:#f2c6a0}
+    table{width:100%;margin:20px 0 28px;border-collapse:collapse;font-size:14px}th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:#fff;background:var(--green);font-size:11px;letter-spacing:.06em;text-transform:uppercase}tbody tr:nth-child(even){background:#f7f9f7}.callout{margin:25px 0;padding:18px 21px;background:var(--soft);border-left:4px solid var(--green);border-radius:0 7px 7px 0}.callout.warning{background:var(--gold-bg);border-color:var(--gold)}.callout.danger{background:var(--red-bg);border-color:var(--red)}.callout p:first-child{margin-top:0}.callout p:last-child{margin-bottom:0}
+    .post{margin:22px 0;padding:25px 28px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 5px 20px rgba(24,50,34,.06)}.post.bad{border-top:5px solid var(--red)}.post.good{border-top:5px solid var(--green)}.post h3{margin:0 0 13px}.post p,.post ul{font-size:14px}details{margin:15px 0 25px}summary{color:var(--green);font-size:13px;font-weight:750;cursor:pointer}footer{margin-top:88px;padding-top:28px;color:var(--muted);border-top:3px solid var(--green);font-size:13px}
+    @media(max-width:900px){nav{position:static;width:auto;padding:20px 24px;border-bottom:1px solid #315c43}.nav-toggle{display:block}nav .part,nav>a:not(.brand),nav .title{display:none}nav.open .part,nav.open>a:not(.brand),nav.open .title{display:block}main{margin:0}article{padding:35px 25px 80px}}@media(max-width:600px){h2{font-size:28px}pre{padding-right:46px}table{display:block;overflow-x:auto}}@media print{nav,#progress,.copy{display:none!important}main{margin:0}article{max-width:none;padding:0}h2{break-before:page}pre{color:#000;background:#eee}}
+  </style>
+</head>
+<body>
+<div id="progress"></div>
+<nav aria-label="Tutorial contents">
+  <a class="brand" href="#top"><strong>McCall</strong><small>Expected Parrot job-post simulations</small></a>
+  <button class="nav-toggle" type="button" aria-expanded="false">Show tutorial contents</button>
+  <div class="title">From a weak economist post to a tested revision</div>
+  <div class="part">First experiment</div>
+  <a href="#orientation">1. Pre-test before publishing</a>
+  <a href="#role">2. Specify the real role</a>
+  <a href="#bad-post">3. Register the first draft</a>
+  <a href="#candidates">4. Build candidate personas</a>
+  <a href="#first-study">5. Run the first study</a>
+  <a href="#feedback">6. Diagnose the first draft</a>
+  <div class="part">Controlled comparison</div>
+  <a href="#revision">7. Write a targeted revision</a>
+  <a href="#comparison">8. Test both posts together</a>
+  <a href="#results">9. Compare candidate responses</a>
+  <a href="#artifacts">10. Inspect the study record</a>
+</nav>
+
+<main><article id="top">
+  <header>
+    <div class="eyebrow">Expected Parrot · Worked package tutorial</div>
+    <h1>Would an economist apply to this job?</h1>
+    <p class="dek">Pre-test a difficult-to-evaluate job post with personas resembling the job seekers you hope to attract, then revise it using their structured feedback.</p>
+    <div class="meta"><span>Tool: <strong>McCall</strong></span><span>Study: <strong>job-post refinement</strong></span><span>Execution: <strong>EDSL Jobs via ep</strong></span></div>
+  </header>
+
+  <section id="orientation">
+    <h2><span>01</span> Pre-test before publishing</h2>
+    <p>Job posts are hard to pre-test. A hiring team can edit the prose, but it cannot readily observe which qualified readers will misunderstand the requirements, infer an unattractive working environment, or decide not to apply. Interviews and applicant data arrive only after the post has already shaped the candidate pool.</p>
+    <p>This study creates personas resembling the kinds of job seekers the company hopes to reach. Each persona reads the same post and answers the same questions about application intent, fit, clarity, missing information, and decisive passages. We begin with an Applied Economist opening.</p>
+    <pre><code>mccall init economist-search --name "Applied Economist search"
+cd economist-search</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "command": "init",
+  "ok": true,
+  "project": "/work/economist-search"
+}</code></pre></details>
+  </section>
+
+  <section id="role">
+    <h2><span>02</span> Specify the real role</h2>
+    <p>Record what the company actually needs before evaluating how the advertisement communicates it. Begin with the role’s title, mission, compensation, location, and first-six-month success criterion.</p>
+    <pre><code>mccall role set \
+  --title "Applied Economist" \
+  --mission "Improve product and policy decisions with credible causal evidence" \
+  --compensation '$155,000–$205,000 base salary' \
+  --location "United States remote; quarterly travel" \
+  --success-after-six-months \
+    "Ship one decision-changing study and establish a reusable measurement design"</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "command": "role.set",
+  "ok": true,
+  "role_id": "applied-economist",
+  "updated": ["compensation", "location", "mission", "success_after_six_months", "title"]
+}</code></pre></details>
+    <p>Add the work itself one responsibility at a time.</p>
+    <pre><code>mccall role responsibility add "Design experiments and quasi-experimental studies"
+mccall role responsibility add "Analyze marketplace and product data"
+mccall role responsibility add "Explain findings to product leaders"</code></pre>
+    <details><summary>Show final response</summary><pre class="output"><code>{
+  "command": "role.responsibility.add",
+  "count": 3,
+  "ok": true,
+  "role_id": "applied-economist"
+}</code></pre></details>
+    <p>Then distinguish requirements from preferences explicitly.</p>
+    <pre><code>mccall role qualification add \
+  "Graduate training or equivalent applied research experience" --kind required
+mccall role qualification add \
+  "Causal inference and statistical programming" --kind required
+mccall role qualification add \
+  "Clear written communication" --kind required
+mccall role qualification add \
+  "PhD in economics or a related quantitative field" --kind preferred
+mccall role qualification add \
+  "Marketplace or technology experience" --kind preferred
+
+mccall role show</code></pre>
+    <details><summary>Show role record</summary><pre class="output"><code>{
+  "command": "role.show",
+  "ok": true,
+  "role": {
+    "id": "applied-economist",
+    "responsibilities": [
+      "Design experiments and quasi-experimental studies",
+      "Analyze marketplace and product data",
+      "Explain findings to product leaders"
+    ],
+    "required_qualifications": [
+      "Graduate training or equivalent applied research experience",
+      "Causal inference and statistical programming",
+      "Clear written communication"
+    ],
+    "preferred_qualifications": [
+      "PhD in economics or a related quantitative field",
+      "Marketplace or technology experience"
+    ]
+  }
+}</code></pre></details>
+  </section>
+
+  <section id="bad-post">
+    <h2><span>03</span> Register the first draft</h2>
+    <p>Our first draft is plausible but poor. It uses inflated language, blurs required and preferred qualifications, says nothing about compensation or location, and gives candidates little sense of daily work or success.</p>
+    <div class="post bad">
+      <h3>Economist — join a world-class team</h3>
+      <p>Acme is seeking a rockstar economist to deliver cutting-edge insights in a fast-paced environment. The ideal candidate is passionate about data, thrives under pressure, and can hit the ground running.</p>
+      <p><strong>Qualifications</strong></p>
+      <ul>
+        <li>PhD in Economics from a top program</li>
+        <li>5–10 years of relevant experience</li>
+        <li>Expert in every major statistical package</li>
+        <li>Outstanding communication and stakeholder-management skills</li>
+        <li>Marketplace, technology, consulting, and policy experience preferred</li>
+      </ul>
+      <p>Other duties as assigned. Competitive compensation. We work hard and play hard.</p>
+    </div>
+    <p>Save that text as <code>posts/original.md</code>, then register it. McCall hashes the exact contents so later edits cannot silently change the experimental condition.</p>
+    <pre><code>mccall post add posts/original.md \
+  --id original \
+  --label "Original vague post"
+
+mccall post list</code></pre>
+    <details><summary>Show responses</summary><pre class="output"><code>{
+  "command": "post.add",
+  "ok": true,
+  "path": ".mccall/posts/original.json",
+  "post_id": "original"
+}
+{
+  "command": "post.list",
+  "ok": true,
+  "posts": [{
+    "id": "original",
+    "label": "Original vague post",
+    "sha256": "528d…"
+  }]
+}</code></pre></details>
+  </section>
+
+  <section id="candidates">
+    <h2><span>04</span> Build candidate personas</h2>
+    <p>Start with McCall’s broad synthetic panel. It includes a conventional fit, nontraditional fit, career changer, passive candidate, near-fit candidate, and risk-sensitive candidate.</p>
+    <pre><code>mccall panel preset broad \
+  --label "Broad economist candidate panel"</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "command": "panel.preset",
+  "ok": true,
+  "panel_id": "broad",
+  "personas": 6
+}</code></pre></details>
+    <p>Generic stress-test personas are useful, but this study needs occupation-specific variation. Add an economist with an adjacent credential and a qualified passive candidate. Each persona records where it came from.</p>
+    <table>
+      <thead><tr><th>Added persona</th><th>Background</th><th>Variation introduced</th></tr></thead>
+      <tbody>
+        <tr><td>Applied policy researcher</td><td>Six years of causal-inference work and a public-policy doctorate</td><td>Meets the role requirements without an economics PhD</td></tr>
+        <tr><td>Passive technology economist</td><td>Seven years of marketplace experiments; currently employed</td><td>Requires clear scope, compensation, flexibility, and authority to move</td></tr>
+      </tbody>
+    </table>
+    <pre><code>{
+  "name": "Applied policy researcher",
+  "source_type": "manual",
+  "source_note": "Stress-test persona authored from the role requirements",
+  "traits": {
+    "career_situation": "Public-policy researcher considering industry",
+    "education": "PhD in Public Policy",
+    "experience": "Six years using experiments and causal inference",
+    "fit": "Meets every required qualification but not the preferred economics PhD",
+    "decision_style": "Avoids roles that treat pedigree as a hard requirement"
+  }
+}</code></pre>
+    <pre><code>mccall panel add-persona personas/policy-researcher.json --panel broad
+mccall panel add-persona personas/passive-tech-economist.json --panel broad
+mccall panel list</code></pre>
+    <details><summary>Show responses</summary><pre class="output"><code>{
+  "command": "panel.add-persona",
+  "ok": true,
+  "panel_id": "broad",
+  "persona_id": "policy-researcher"
+}
+{
+  "command": "panel.add-persona",
+  "ok": true,
+  "panel_id": "broad",
+  "persona_id": "passive-tech-economist"
+}
+{
+  "command": "panel.list",
+  "ok": true,
+  "panels": [{
+    "id": "broad",
+    "label": "Broad economist candidate panel",
+    "persona_ids": [
+      "conventional-fit", "nontraditional-fit", "career-changer",
+      "passive-candidate", "near-fit", "risk-sensitive",
+      "policy-researcher", "passive-tech-economist"
+    ]
+  }]
+}</code></pre></details>
+    <table>
+      <thead><tr><th>Persona source</th><th>Good use</th><th>Interpretation</th></tr></thead>
+      <tbody>
+        <tr><td><code>synthetic</code></td><td>Systematic combinations of fit and decision priorities</td><td>Designed stress test</td></tr>
+        <tr><td><code>manual</code></td><td>Hiring-team hypotheses and edge cases</td><td>Authored scenario</td></tr>
+        <tr><td><code>research</code></td><td>Traits derived from a documented public source</td><td>Source-bounded construction</td></tr>
+        <tr><td><code>observed_anonymized</code></td><td>Appropriately used and minimized employer records</td><td>Observed basis, still a simulated response</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="first-study">
+    <h2><span>05</span> Run the first study</h2>
+    <p>McCall creates the experiment; <code>ep</code> executes it. The generated Jobs package contains eight questions, the selected post as a scenario, and the candidate panel as agents. It contains no model choice.</p>
+    <pre><code>mccall study build \
+  --panel broad \
+  --post original \
+  --id original-diagnostic \
+  --output original-diagnostic.jobs.ep</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "command": "study.build",
+  "ok": true,
+  "study": {
+    "id": "original-diagnostic",
+    "post_ids": ["original"],
+    "panel_id": "broad",
+    "expected_results": 8,
+    "jobs_path": "/work/economist-search/original-diagnostic.jobs.ep"
+  }
+}</code></pre></details>
+    <pre><code>
+ep run \
+  --jobs original-diagnostic.jobs.ep \
+  --model gemini-2.5-flash \
+  --service google \
+  --local \
+  --output original-diagnostic-results.ep</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "status": "ok",
+  "data": {
+    "meta": {
+      "model_count": 1,
+      "agent_count": 8,
+      "scenario_count": 1,
+      "result_count": 8,
+      "completed_interview_count": 8,
+      "failed_interview_count": 0,
+      "saved": {"path": "original-diagnostic-results.ep"}
+    }
+  }
+}</code></pre></details>
+    <p>Preserve both packages. The Jobs artifact records exactly what was asked; the Results artifact records answers and model provenance.</p>
+    <pre><code>mccall results ingest \
+  original-diagnostic-results.ep \
+  --study original-diagnostic
+
+mccall report build --study original-diagnostic</code></pre>
+    <details><summary>Show responses</summary><pre class="output"><code>{
+  "command": "results.ingest",
+  "complete": true,
+  "ok": true,
+  "responses": 8,
+  "study_id": "original-diagnostic"
+}
+{
+  "command": "report.build",
+  "ok": true,
+  "path": ".mccall/reports/original-diagnostic.md",
+  "study_id": "original-diagnostic"
+}</code></pre></details>
+  </section>
+
+  <section id="feedback">
+    <h2><span>06</span> Diagnose the first draft</h2>
+    <p>The first run completed eight interviews with Gemini 2.5 Flash. Three candidates selected a positive application decision; five selected a negative decision. No candidate rated the post clear.</p>
+    <table>
+      <thead><tr><th>Candidate</th><th>Decision</th><th>Diagnostic feedback</th></tr></thead>
+      <tbody>
+        <tr><td>Conventional strong fit</td><td>Probably apply</td><td>Requested responsibilities, salary, work arrangement, team structure, and working hours.</td></tr>
+        <tr><td>Nontraditional strong fit</td><td>Definitely not</td><td>Read the economics PhD as a hard requirement and asked whether equivalent experience counts.</td></tr>
+        <tr><td>Career changer</td><td>Definitely not</td><td>Could not map transferable skills to undefined responsibilities or “relevant” experience.</td></tr>
+        <tr><td>Passive candidate</td><td>Definitely not</td><td>Found no concrete compensation, flexibility, or scope sufficient to justify a move.</td></tr>
+        <tr><td>Near fit</td><td>Probably apply</td><td>Read the preferred experience as potentially mandatory because the categories were blurred.</td></tr>
+        <tr><td>Risk-sensitive candidate</td><td>Definitely not</td><td>Read “thrives under pressure” and “work hard and play hard” as workload signals.</td></tr>
+        <tr><td>Passive technology economist</td><td>Definitely apply</td><td>The rationale nevertheless called the post too generic to compel an application and requested scope, compensation, flexibility, and authority.</td></tr>
+      </tbody>
+    </table>
+    <p>The structured decision and rationale conflict for the passive technology economist. The raw response is retained; this inconsistency is visible rather than silently recoded. Across the eight responses, revision suggestions cluster around five changes:</p>
+    <ol>
+      <li>Describe the decisions and studies the economist will own.</li>
+      <li>Separate required qualifications from preferred experience.</li>
+      <li>Accept equivalent applied research preparation.</li>
+      <li>Publish compensation, location, and travel expectations.</li>
+      <li>Replace culture slogans with specific working conditions and success criteria.</li>
+    </ol>
+  </section>
+
+  <section id="revision">
+    <h2><span>07</span> Write a targeted revision</h2>
+    <p>The revision should respond to diagnosed information failures without inventing benefits or relaxing requirements the company truly needs. Every substantive claim below comes from the private role brief.</p>
+    <div class="post good">
+      <h3>Applied Economist</h3>
+      <p>Help Acme make product and policy decisions with credible causal evidence. You will design experiments and quasi-experimental studies, analyze marketplace and product data, and explain findings to product leaders.</p>
+      <p><strong>In your first six months</strong>, you will ship one decision-changing study and establish a reusable measurement design with product and data-science partners.</p>
+      <p><strong>Required</strong></p>
+      <ul>
+        <li>Graduate training or equivalent applied research experience</li>
+        <li>Experience with causal inference and statistical programming</li>
+        <li>Ability to explain technical findings clearly in writing</li>
+      </ul>
+      <p><strong>Helpful, not required:</strong> a PhD in economics or a related quantitative field, and experience with marketplaces or technology products.</p>
+      <p><strong>Location and compensation:</strong> United States remote, with quarterly travel. Base salary is $155,000–$205,000. The final offer depends on experience and location.</p>
+    </div>
+    <pre><code>mccall post add posts/revised.md \
+  --id revised \
+  --label "Evidence-led revision"</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "command": "post.add",
+  "ok": true,
+  "path": ".mccall/posts/revised.json",
+  "post_id": "revised"
+}</code></pre></details>
+  </section>
+
+  <section id="comparison">
+    <h2><span>08</span> Test both posts together</h2>
+    <p>Build one study containing both posts and the same candidate panel. Rerunning the original costs additional inference, but it reduces a serious comparison problem: model versions, defaults, or panel composition may have changed since the first diagnostic.</p>
+    <pre><code>mccall study build \
+  --panel broad \
+  --post original \
+  --post revised \
+  --id original-vs-revised \
+  --output original-vs-revised.jobs.ep</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "command": "study.build",
+  "ok": true,
+  "study": {
+    "id": "original-vs-revised",
+    "post_ids": ["original", "revised"],
+    "panel_id": "broad",
+    "expected_results": 16,
+    "jobs_path": "/work/economist-search/original-vs-revised.jobs.ep"
+  }
+}</code></pre></details>
+    <pre><code>
+ep run \
+  --jobs original-vs-revised.jobs.ep \
+  --model gemini-2.5-flash \
+  --service google \
+  --local \
+  --output original-vs-revised-results.ep</code></pre>
+    <details><summary>Show response</summary><pre class="output"><code>{
+  "status": "ok",
+  "data": {"meta": {
+    "agent_count": 8,
+    "scenario_count": 2,
+    "result_count": 16,
+    "completed_interview_count": 16,
+    "failed_interview_count": 0
+  }}
+}</code></pre></details>
+    <pre><code>
+mccall results ingest \
+  original-vs-revised-results.ep \
+  --study original-vs-revised
+
+mccall report build --study original-vs-revised</code></pre>
+    <details><summary>Show responses</summary><pre class="output"><code>{
+  "command": "results.ingest",
+  "complete": true,
+  "ok": true,
+  "responses": 16,
+  "study_id": "original-vs-revised"
+}
+{
+  "command": "report.build",
+  "ok": true,
+  "path": ".mccall/reports/original-vs-revised.md",
+  "study_id": "original-vs-revised"
+}</code></pre></details>
+    <div class="callout"><strong>Why one comparison job?</strong> Both posts receive the same questions, personas, model selection, and run context. McCall normalizes each response by <code>post_id</code> and <code>persona_id</code>, making missing or unexpected pairs detectable.</div>
+  </section>
+
+  <section id="results">
+    <h2><span>09</span> Compare candidate responses</h2>
+    <p>The controlled run completed 16 interviews: the same eight personas evaluated both posts with Gemini 2.5 Flash.</p>
+    <table>
+      <thead><tr><th>Measure</th><th>Original</th><th>Revised</th><th>Difference</th></tr></thead>
+      <tbody>
+        <tr><td>Positive application intent</td><td>3 of 8 (37.5%)</td><td>7 of 8 (87.5%)</td><td>+4 candidates</td></tr>
+        <tr><td>Definitely apply</td><td>1 of 8</td><td>6 of 8</td><td>+5 candidates</td></tr>
+        <tr><td>Clear or very clear</td><td>0 of 8</td><td>8 of 8</td><td>+8 candidates</td></tr>
+        <tr><td>Very clear</td><td>0 of 8</td><td>7 of 8</td><td>+7 candidates</td></tr>
+      </tbody>
+    </table>
+    <table>
+      <thead><tr><th>Candidate</th><th>Original decision</th><th>Revised decision</th><th>Revised clarity</th></tr></thead>
+      <tbody>
+        <tr><td>Conventional strong fit</td><td>Probably apply</td><td>Definitely apply</td><td>Very clear</td></tr>
+        <tr><td>Nontraditional strong fit</td><td>Definitely not</td><td>Definitely apply</td><td>Very clear</td></tr>
+        <tr><td>Career changer</td><td>Definitely not</td><td>Definitely apply</td><td>Very clear</td></tr>
+        <tr><td>Passive candidate</td><td>Definitely not</td><td>Probably apply</td><td>Very clear</td></tr>
+        <tr><td>Near fit</td><td>Probably apply</td><td>Definitely apply</td><td>Very clear</td></tr>
+        <tr><td>Risk-sensitive candidate</td><td>Definitely not</td><td>Probably not</td><td>Clear</td></tr>
+        <tr><td>Applied policy researcher</td><td>Probably not</td><td>Definitely apply</td><td>Very clear</td></tr>
+        <tr><td>Passive technology economist</td><td>Definitely apply</td><td>Definitely apply</td><td>Very clear</td></tr>
+      </tbody>
+    </table>
+    <p>Feedback on the revised post shifted to team structure, total compensation, examples of equivalent experience, travel details, decision authority, and the workload implied by the six-month goal. The risk-sensitive candidate remained negative because that goal still appeared aggressive.</p>
+  </section>
+
+  <section id="artifacts">
+    <h2><span>10</span> Inspect the study record</h2>
+    <pre><code>economist-search/
+├── mccall.json
+├── posts/
+│   ├── original.md
+│   └── revised.md
+├── personas/
+│   ├── policy-researcher.json
+│   └── passive-tech-economist.json
+├── original-diagnostic.jobs.ep
+├── original-diagnostic-results.ep
+├── original-vs-revised.jobs.ep
+├── original-vs-revised-results.ep
+└── .mccall/
+    ├── role/role.json
+    ├── posts/{original,revised}.json
+    ├── personas/*.json
+    ├── panels/broad.json
+    ├── studies/{original-diagnostic,original-vs-revised}.json
+    ├── results/*.json
+    └── reports/*.md</code></pre>
+    <p>The source Markdown remains easy to edit. Registered post records preserve the exact text and its SHA-256 digest. Study records bind post IDs, persona IDs, panel, expected result count, and the Git-backed EDSL artifact.</p>
+    <h3>The complete experimental loop</h3>
+    <pre><code>mccall post add posts/original.md --id original
+mccall panel preset broad
+mccall study build --panel broad --post original --id original-diagnostic \
+  --output original-diagnostic.jobs.ep
+ep run --jobs original-diagnostic.jobs.ep \
+  --model gemini-2.5-flash --service google --local \
+  --output original-diagnostic-results.ep
+mccall results ingest original-diagnostic-results.ep \
+  --study original-diagnostic
+
+mccall post add posts/revised.md --id revised
+mccall study build --panel broad --post original --post revised \
+  --id original-vs-revised --output original-vs-revised.jobs.ep
+ep run --jobs original-vs-revised.jobs.ep \
+  --model gemini-2.5-flash --service google --local \
+  --output original-vs-revised-results.ep
+mccall results ingest original-vs-revised-results.ep \
+  --study original-vs-revised
+mccall report build --study original-vs-revised</code></pre>
+  </section>
+
+  <footer>Expected Parrot · McCall job-post study toolkit · Explicit provenance and reproducible comparisons</footer>
+</article></main>
+<script>
+  function escapeHtml(value){return value.replace(/[&<>]/g,function(char){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[char]})}
+  document.querySelectorAll("pre code").forEach(function(code){
+    var source=code.textContent;
+    if(!/(^|\n)\s*(mccall|ep)\b/.test(source))return;
+    code.parentElement.classList.add("command");
+    var pattern=/("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|--[a-z0-9_-]+|\b(?:mccall|ep)\b|\b(?:init|import|role|post|panel|study|results|report|run|add|list|preset|build|ingest|add-persona|set|show|responsibility|qualification)\b)/gi;
+    var html="",last=0,match;
+    while((match=pattern.exec(source))){
+      html+=escapeHtml(source.slice(last,match.index));
+      var token=match[0],kind=/^(mccall|ep)$/i.test(token)?"program":token.indexOf("--")===0?"option":/^["']/.test(token)?"value":"command";
+      html+='<span class="tok-'+kind+'">'+escapeHtml(token)+'</span>';last=pattern.lastIndex;
+    }
+    code.innerHTML=html+escapeHtml(source.slice(last));
+  });
+  document.querySelectorAll("pre").forEach(function(pre){
+    var button=document.createElement("button");button.className="copy";button.textContent="Copy";
+    button.addEventListener("click",function(){navigator.clipboard.writeText(pre.innerText.replace(/Copy$/," ").trim());button.textContent="Copied";setTimeout(function(){button.textContent="Copy"},1200)});
+    pre.appendChild(button);
+  });
+  var toggle=document.querySelector(".nav-toggle"),nav=document.querySelector("nav");
+  toggle.addEventListener("click",function(){var open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.textContent=open?"Hide tutorial contents":"Show tutorial contents"});
+  addEventListener("scroll",function(){var h=document.documentElement,span=h.scrollHeight-h.clientHeight;document.getElementById("progress").style.width=(span?100*h.scrollTop/span:0)+"%"});
+</script>
+</body>
+</html>

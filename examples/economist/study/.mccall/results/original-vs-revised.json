@@ -1,0 +1,584 @@
+{
+  "ingested_at": "2026-08-14T11:54:27.341529+00:00",
+  "rows": [
+    {
+      "answers": {
+        "application_decision": "probably_apply",
+        "decision_reason": "I am applying for this Economist position because it presents an excellent alignment with my professional background and career goals. My qualifications meet all the stated requirements, and I possess most of the preferred experience, making me a strong candidate. I am particularly drawn to the opportunity to deliver cutting-edge insights as part of a world-class team, which represents a clear and exciting next step in my career.",
+        "decisive_passages": [
+          "Competitive compensation.",
+          "PhD in Economics from a top program",
+          "rockstar economist to deliver cutting-edge insights"
+        ],
+        "missing_information": [
+          "Specific job responsibilities and projects",
+          "Detailed compensation package (salary range, bonus, benefits)",
+          "Expected work-life balance and typical working hours",
+          "Team structure and who the role reports to",
+          "Location and work arrangement (remote, hybrid, or in-office)"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "mixed",
+        "revision_suggestion": "As someone currently employed in my field, I'm looking for a clear improvement over my current role. The single change that would most improve this post for me would be **including a specific salary range.**\n\nThe post mentions \"competitive compensation,\" but that's very vague. For me to consider moving from my current stable position, I need to know if the compensation represents a clear step up or at least meets my expectations for a \"rockstar\" economist with my level of experience and qualifications. A concrete salary range would immediately tell me if this opportunity is worth exploring further as a potential improvement to my career.",
+        "role_summary": "Based on this job post, an employee in this role would primarily be responsible for generating high-level, innovative economic insights. This would involve using their expertise in various statistical packages to analyze data and develop these \"cutting-edge insights.\" A significant part of the job would also entail effectively communicating these findings and managing relationships with different stakeholders to ensure the insights are understood and utilized. The mention of \"other duties as assigned\" suggests there would be a range of additional tasks beyond these core responsibilities.\n\nSuccess in this position would likely be judged on several key factors. The primary measure would be the quality and originality of the economic insights delivered. The ability to produce these insights quickly and effectively within a \"fast-paced environment\" and \"under pressure\" would also be critical. Furthermore, demonstrating \"outstanding communication and stakeholder-management skills\" would be essential for ensuring the insights have an impact. Finally, the expectation to \"hit the ground running\" implies that immediate productivity and contribution would be a strong indicator of success."
+      },
+      "persona_id": "conventional-fit",
+      "persona_name": "Conventional strong fit",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-1",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "I am applying because this role presents a compelling opportunity to leverage my expertise in causal inference and statistical programming to directly influence product and policy decisions at Acme. The prospect of owning decision-changing studies and establishing reusable measurement designs offers a clear path for significant impact and professional growth. This represents a clear improvement over my current role, making it an attractive next step in my career.",
+        "decisive_passages": [
+          "Help Acme make product and policy decisions with credible causal evidence.",
+          "In your first six months, you will ship one decision-changing study and establish a reusable measurement design with product and data-science partners.",
+          "The base salary range is $155,000\u2013$205,000."
+        ],
+        "missing_information": [
+          "Full compensation package (beyond base salary)",
+          "Team structure and reporting line",
+          "Opportunities for career growth and advancement",
+          "Company culture and work-life balance",
+          "Specific technologies and tools used"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "As someone currently employed in this occupation and looking for a clear improvement, I'd most appreciate a section detailing the **team culture and how economists collaborate with product and data science partners**.\n\nThe post clearly outlines the tasks, expectations, and compensation, which is great. However, for a selective candidate like me, understanding the day-to-day working environment, the level of intellectual support, and the specific dynamics of cross-functional collaboration would be key to seeing if this role offers a *better* fit and a more fulfilling experience than my current position. It would help me envision myself thriving within Acme's specific context.",
+        "role_summary": "Based on the job post, an Applied Economist at Acme would primarily focus on using data and research to help the company make better product and policy decisions. This involves:\n\n*   **Designing and conducting studies:** They would be responsible for creating and carrying out both experiments and quasi-experimental studies from start to finish.\n*   **Analyzing data:** They'd use statistical tools to analyze data related to Acme's marketplace and products.\n*   **Collaborating with teams:** They would work closely with product and data-science teams to ensure their research findings are actually used to inform decisions.\n*   **Communicating results:** A key part of the role is explaining complex research methods, the uncertainty involved, and their recommendations clearly to people who aren't specialists in the field.\n\nSuccess in this role would be judged quite concretely, especially in the initial period. Within the first six months, an employee would be expected to:\n\n*   **Deliver impactful research:** Successfully complete one study that directly leads to a change in a decision.\n*   **Establish sustainable processes:** Create a reusable system for measurement in collaboration with product and data-science partners."
+      },
+      "persona_id": "conventional-fit",
+      "persona_name": "Conventional strong fit",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-2",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_not",
+        "decision_reason": "While I'm confident in my ability to deliver cutting-edge insights and possess strong analytical and communication skills, the job post explicitly requires a PhD in Economics from a top program. My experience has been built through an adjacent occupation and independent work, which means I don't hold that specific conventional credential. Since the posting doesn't indicate that equivalent experience would be considered, I'm concerned my application wouldn't meet this primary qualification.",
+        "decisive_passages": [
+          "PhD in Economics from a top program",
+          "5\u201310 years of relevant experience",
+          "Marketplace, technology, consulting, and policy experience preferred"
+        ],
+        "missing_information": [
+          "Is the PhD requirement flexible, or is equivalent professional experience accepted?",
+          "What specific types of experience are considered 'relevant,' especially if gained through adjacent occupations or independent work?",
+          "Which specific statistical packages are considered 'major' for this role?",
+          "What does 'top program' mean for the PhD?",
+          "Can you describe the typical projects or challenges an Economist at Acme works on?"
+        ],
+        "perceived_fit": "low",
+        "post_clarity": "mixed",
+        "revision_suggestion": "The single change that would most improve this post for me would be to clarify the \"PhD in Economics from a top program\" requirement.\n\nAs someone who has built relevant skills through an adjacent occupation and independent work, I can perform the work, but I lack that specific conventional credential. Adding a phrase like \"or equivalent practical experience\" to that qualification would make a huge difference. It would signal that the company is open to candidates like me who have demonstrated the necessary expertise through alternative paths, rather than strictly adhering to a traditional academic background. Without that flexibility, it's hard to tell if my experience would even be considered.",
+        "role_summary": "From what I understand, an Economist at Acme would be primarily responsible for analyzing data to come up with new and valuable economic insights. They'd be expected to be highly skilled with statistical software and able to clearly explain their findings to various people within the company, managing those relationships effectively. It sounds like they'd need to be ready to tackle a range of tasks, potentially touching on marketplace trends, technology, consulting, or policy, and adapt quickly to new projects.\n\nSuccess in this role would be judged by the quality and originality of the insights they produce \u2013 they're looking for \"cutting-edge\" work. Being able to perform well and deliver results even when things are moving fast, and getting up to speed quickly, would also be key indicators. Their ability to communicate effectively and manage stakeholder expectations would be crucial. Essentially, they'd be expected to be a high-impact individual who works diligently and thrives in a demanding, fast-paced environment."
+      },
+      "persona_id": "nontraditional-fit",
+      "persona_name": "Nontraditional strong fit",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-3",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "I've decided to apply for this position. The job description explicitly states that \"equivalent applied research experience\" is acceptable in place of graduate training, which directly aligns with how I've built my skills. My background in an adjacent field and independent work has provided me with strong experience in causal inference and statistical programming, and I'm confident I can meet the requirements.",
+        "decisive_passages": [
+          "Graduate training or equivalent applied research experience",
+          "A PhD in economics or a related quantitative field",
+          "Experience with causal inference and statistical programming"
+        ],
+        "missing_information": [
+          "What specific types of projects or experiences would be considered 'equivalent applied research experience'?",
+          "How will my 'equivalent applied research experience' be evaluated during the hiring process?",
+          "What are the common backgrounds or career paths of current Applied Economists at Acme?",
+          "Are there opportunities for mentorship or professional development for team members?",
+          "What are the primary programming languages or tools used for statistical analysis?"
+        ],
+        "perceived_fit": "high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "The post does a good job of mentioning \"equivalent applied research experience\" as an alternative to graduate training, which is really encouraging for someone like me who's built skills through other avenues. However, it would be even more helpful if they could offer a little more detail or examples of what that \"equivalent experience\" looks like.\n\nFor instance, are they looking for a certain number of years in a specific type of role, a portfolio of independent projects demonstrating causal inference, or something else entirely? Knowing what specific kinds of non-traditional experience they value would help me better understand if my background truly aligns with their requirements.",
+        "role_summary": "Okay, so from what I'm reading, an Applied Economist at Acme would be focused on using data to understand *why* things are happening with their products and in the marketplace. They'd be the one designing and running studies \u2013 things like experiments or other statistical analyses \u2013 to gather solid evidence. Their main goal is to take these findings, explain them clearly to product leaders who might not have a technical background, and then work with other teams to actually turn those insights into real product or policy decisions. It sounds like a role that really owns the entire process, from asking the right questions to seeing the answers implemented.\n\nAs for how success would be judged, the job post is pretty specific, especially for the first six months. The big markers of success would be completing one study that directly leads to a product or policy decision being changed \u2013 so, tangible impact is key. The other important measure is establishing a reusable way to measure things, working with their product and data science partners. Beyond that initial period, I'd infer success would continue to be about consistently delivering credible evidence that helps Acme make better, data-driven decisions and effectively communicating those complex findings."
+      },
+      "persona_id": "nontraditional-fit",
+      "persona_name": "Nontraditional strong fit",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-4",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_not",
+        "decision_reason": "I've decided against applying for this Economist position. While I bring strong analytical skills from my current field, the job post emphasizes 5-10 years of directly relevant experience and specific industry preferences, which I don't fully possess under the Economist title. Additionally, the expectation to \"hit the ground running\" without explicit responsibilities makes it challenging to see how my transferable skills would align without more defined training or project scope.",
+        "decisive_passages": [
+          "PhD in Economics from a top program",
+          "5\u201310 years of relevant experience",
+          "can hit the ground running"
+        ],
+        "missing_information": [
+          "What are the specific day-to-day responsibilities and projects?",
+          "What exactly qualifies as 'relevant experience' for someone transitioning from an adjacent field?",
+          "Which specific statistical packages and software are used most frequently?",
+          "What is the team structure and who would I be reporting to?",
+          "Are there opportunities for professional development or training to bridge any skill gaps?"
+        ],
+        "perceived_fit": "low",
+        "post_clarity": "mixed",
+        "revision_suggestion": "The most impactful change for me would be to **add a clear section outlining the specific responsibilities and day-to-day tasks of the role.**\n\nAs someone moving from an adjacent field, it's hard to tell if my transferable skills are a good fit when the post only mentions \"deliver cutting-edge insights\" and \"other duties as assigned.\" Knowing what the actual work involves would help me understand how my experience applies and if I could be trained for specific aspects, making the \"relevant experience\" and \"hit the ground running\" requirements much clearer.",
+        "role_summary": "Based on this job post, it seems the Economist at Acme would primarily be involved in deep data analysis to uncover new and advanced economic understandings. They'd use a wide range of statistical software to process information and then translate those findings into clear, impactful insights.\n\nA significant part of the role would also involve communicating these insights to various people within or outside the company, and managing those relationships effectively to ensure the information is understood and utilized. While not explicitly detailed, the mention of \"marketplace, technology, consulting, and policy experience preferred\" suggests these insights would likely be applied to strategic decisions or problem-solving in those specific areas. It also sounds like they'd be expected to handle other tasks as needed, beyond their core analytical and communication duties.\n\nSuccess in this role would be judged by several factors:\n\n1.  **The quality and originality of their insights:** How \"cutting-edge\" and valuable their economic findings truly are.\n2.  **Performance under pressure:** Their ability to deliver high-quality work and maintain effectiveness even when facing tight deadlines or demanding situations.\n3.  **Speed of contribution:** How quickly they can integrate into the team and start making significant contributions without a long ramp-up period.\n4.  **Communication and relationship management:** Their skill in clearly presenting complex economic information and building strong, productive relationships with stakeholders.\n5.  **Overall impact:** The job emphasizes being a \"rockstar,\" which suggests success would also be measured by their overall influence and the tangible positive results stemming from their work. They'd be expected to dedicate themselves fully to their work, reflecting the \"work hard\" culture."
+      },
+      "persona_id": "career-changer",
+      "persona_name": "Career changer",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-5",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "I'm applying because this role perfectly aligns with my analytical and research background, even though my previous experience wasn't in an identical field. I have strong experience designing studies, applying causal inference, and explaining complex findings, which are central to the \"What you will do\" section. I'm excited by the opportunity to apply these transferable skills to make product and policy decisions with credible evidence.",
+        "decisive_passages": [
+          "In your first six months, you will ship one decision-changing study and establish a reusable measurement design with product and data-science partners.",
+          "Graduate training or equivalent applied research experience",
+          "A PhD in economics or a related quantitative field"
+        ],
+        "missing_information": [
+          "Team structure and mentorship for new hires",
+          "Specific technologies and tools used for analysis",
+          "Onboarding or training for marketplace/tech product domain knowledge",
+          "Examples of successful 'equivalent applied research experience' backgrounds",
+          "Opportunities for career growth and professional development"
+        ],
+        "perceived_fit": "high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "The single change that would most improve this post for me would be to rephrase the \"Helpful, not required\" section regarding the PhD.\n\nInstead of:\n\"Helpful, not required\n- A PhD in economics or a related quantitative field\"\n\nI would change it to:\n\"Helpful, not required\n- Demonstrated deep expertise in advanced quantitative methods, often gained through a PhD",
+        "role_summary": "Okay, based on this job post, it sounds like an Applied Economist at Acme would primarily be focused on using data and rigorous analytical methods to help the company make better decisions about their products and overall strategy.\n\n**What this employee would do:**\n\nThey would be responsible for designing and carrying out studies \u2013 like experiments or other types of data analysis \u2013 to figure out the cause-and-effect relationships behind marketplace and product trends. This means they'd be digging into a lot of data, using statistical tools to make sense of it. A really crucial part of the role is then working hand-in-hand with product teams and data scientists to take those findings and turn them into actual changes or improvements. And, importantly, they'd need to be able to explain all the technical details, the results, and what they recommend in a clear, straightforward way so that people who aren't experts can understand and act on it.\n\n**How success would be judged:**\n\nSuccess in this role seems to be judged quite explicitly, especially in the initial phase. Within the first six months, the employee would be expected to achieve two main things:\n\n1.  **Deliver a study that directly changes a decision:** This means their research and recommendations would need to be impactful enough to actually alter a product or policy choice at Acme.\n2.  **Create a reusable measurement system:** They would need to establish a standardized way of measuring things that can be used repeatedly by other teams, indicating they're building lasting tools and processes for the company.\n\nBeyond these initial milestones, overall success would likely be judged by their ongoing ability to provide credible, data-driven evidence that consistently helps Acme make informed product and policy decisions, and by their effectiveness in communicating those insights and collaborating with partners."
+      },
+      "persona_id": "career-changer",
+      "persona_name": "Career changer",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-6",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_not",
+        "decision_reason": "I am currently employed and not actively searching, so I only consider new opportunities if the compensation, scope, and flexibility are truly compelling and credible. This job post, while interesting, doesn't provide enough detail to meet those criteria. The compensation is vaguely described as \"competitive,\" and there's no clear indication of the flexibility or the full scope of responsibilities beyond \"other duties as assigned.\" Without more compelling information, I would not pursue this role at this time.",
+        "decisive_passages": [
+          "Competitive compensation",
+          "Other duties as assigned",
+          "We work hard and play hard"
+        ],
+        "missing_information": [
+          "Specific compensation range or benefits package",
+          "Detailed scope of responsibilities and typical projects",
+          "Information on work-life balance expectations or remote work flexibility",
+          "Details about the team structure and who the role reports to",
+          "Specifics about the company's industry, products, or mission"
+        ],
+        "perceived_fit": "high",
+        "post_clarity": "mixed",
+        "revision_suggestion": "As a passive candidate, I'm not actively looking, so I'd need a very compelling reason to consider a new role. The single change that would most improve this post for me would be to **include a specific salary range**.\n\n\"Competitive compensation\" is too vague. To make a move, I need to know if the compensation is truly compelling and credible, and a concrete range would immediately tell me if this opportunity is worth exploring further. Without it, there's little incentive for me to engage.",
+        "role_summary": "Based on this description, the Economist at Acme would primarily be responsible for leveraging their advanced economic expertise and data analysis skills to generate novel and impactful insights. They would apply these insights across various domains, potentially including marketplace dynamics, technology trends, consulting projects, or policy analysis, given the preferred experience. A significant part of the role would also involve effectively communicating these complex findings to different stakeholders and managing those relationships. They would be expected to contribute immediately and operate effectively in a demanding, fast-paced environment.\n\nSuccess in this role appears to be judged by several factors. The core measure would be the quality and originality of the \"cutting-edge insights\" they deliver. Their ability to \"hit the ground running\" and \"thrive under pressure\" suggests that speed of impact and resilience in a high-stakes environment are critical. Furthermore, \"outstanding communication and stakeholder-management skills\" indicate that the effectiveness of their insights is tied to how well they are conveyed and adopted by others. The overall expectation is for a \"rockstar\" level of performance, implying significant, visible contributions and a strong work ethic."
+      },
+      "persona_id": "passive-candidate",
+      "persona_name": "Passive candidate",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-7",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "probably_apply",
+        "decision_reason": "While the role offers an interesting scope of work and the flexibility of a remote position, the compensation range presented does not appear compelling enough to warrant a move from my current satisfactory employment. As I am not actively searching, a potential new opportunity would need to offer a more significant incentive to explore.",
+        "decisive_passages": [
+          "The base salary range is $155,000\u2013$205,000.",
+          "This is a United States remote role with quarterly travel.",
+          "In your first six months, you will ship one decision-changing study and establish a reusable measurement design with product and data-science partners."
+        ],
+        "missing_information": [
+          "Total compensation package (equity, bonus, benefits)",
+          "Team structure and reporting line",
+          "Opportunities for career growth and advancement",
+          "Company culture and work-life balance expectations",
+          "Specific details about Acme's products or marketplace"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "For a candidate like me, who is employed and not actively searching, the single change that would most improve this post would be to **include details about the full compensation package, beyond just the base salary range.**\n\nWhile the base salary range is provided ($155,000\u2013$205,000), for someone to consider leaving a current, stable role, understanding the total compensation picture is crucial. This would include information on equity grants, bonuses, and key benefits. This level of transparency would make the compensation aspect truly \"compelling and credible,\" allowing me to properly evaluate the overall value of the opportunity.",
+        "role_summary": "Okay, based on this description, the person in this role would primarily be an expert in applying economic and statistical methods to guide business decisions. They'd be responsible for designing and running studies, both experimental and quasi-experimental, to understand cause-and-effect relationships related to products and the marketplace. After analyzing the data, a key part of the job is to clearly explain these findings, including any uncertainties, to product leaders and other non-specialists, ultimately helping them make informed choices.\n\nSuccess in this position would be judged quite concretely, especially in the initial phase. Within the first six months, the expectation is to deliver at least one study that directly leads to a significant product or policy decision. Additionally, they would need to establish a standardized, reusable way to measure things, collaborating with product and data science teams. Beyond that, ongoing success would likely be measured by their ability to consistently provide credible causal evidence that influences product and policy decisions, effectively translating complex analyses into actionable recommendations for the business."
+      },
+      "persona_id": "passive-candidate",
+      "persona_name": "Passive candidate",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-8",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "probably_apply",
+        "decision_reason": "The primary reason for my application decision stems from the interplay between the listed qualifications and the overall tone of the job description. While I meet all the explicitly required criteria for this Economist role, I fall short on the preferred \"marketplace experience.\" The strong emphasis on being a \"rockstar\" who can \"hit the ground running\" blurs the line for me, making this preferred experience feel more like an implicit",
+        "decisive_passages": [
+          "PhD in Economics from a top program",
+          "Marketplace, technology, consulting, and policy experience preferred",
+          "rockstar economist to deliver cutting-edge insights in a fast-paced environment."
+        ],
+        "missing_information": null,
+        "perceived_fit": "high",
+        "post_clarity": "mixed",
+        "revision_suggestion": "The single change that would most improve this post for a candidate like me would be to add a clarifying sentence about the preferred qualifications.\n\nSpecifically, after the line \"Marketplace, technology, consulting, and policy experience preferred,\" I would add: \"**We encourage applications from candidates who demonstrate strong experience in some, but not necessarily all, of these preferred areas.**\"\n\nAs someone who meets all the",
+        "role_summary": "Based on this job post, an Economist at Acme would primarily be responsible for analyzing data extensively to generate and deliver innovative, \"cutting-edge\" insights. This would involve being an expert in various statistical packages and applying that knowledge to complex problems. A significant part of the role would also involve clearly communicating these insights and managing relationships with different stakeholders across the organization. The mention of \"other duties as assigned\" and preferred experience in areas like marketplace, technology, consulting, and policy suggests the role would be quite dynamic, with insights potentially applied across diverse business contexts.\n\nSuccess in this position would likely be judged on several key factors. First, the quality and originality of the insights produced; they would need to be truly \"cutting-edge\" and impactful. Second, the ability to operate effectively and contribute immediately in a \"fast-paced\" and high-pressure environment, demonstrating that they can \"hit the ground running\" and \"thrive under pressure.\" Finally, strong communication and stakeholder management skills would be crucial, ensuring that their insights are not just brilliant but also clearly understood and actionable by others within the company."
+      },
+      "persona_id": "near-fit",
+      "persona_name": "Near fit",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-9",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "I am applying for this Applied Economist role at Acme. My background aligns well with all the required qualifications, including graduate training, experience with causal inference and statistical programming, and the ability to explain technical findings clearly. Although I do not have a PhD, I bring valuable experience with marketplaces and technology products, which is listed as helpful. As an active job seeker in this occupation, I am confident I can make a significant impact and am eager to move forward.",
+        "decisive_passages": [
+          "Applied Economist",
+          "Graduate training or equivalent applied research experience",
+          "A PhD in economics or a related quantitative field"
+        ],
+        "missing_information": [
+          "What constitutes 'equivalent applied research experience'?",
+          "How heavily are the 'helpful, not required' qualifications weighted?",
+          "What are the specifics of the quarterly travel (duration, location, purpose)?",
+          "What is the team structure for economists or the data science team I'd join?",
+          "What are the opportunities for career growth or advancement?"
+        ],
+        "perceived_fit": "high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "As someone who meets the required qualifications but misses one preferred one, and tends to self-select out when criteria are blurred, the single change that would most improve this post for me is to **clarify that meeting the 'graduate training or equivalent applied research experience' requirement is sufficient, even without a PhD.**\n\nRight now, \"Graduate training or equivalent applied research experience\" is listed as required, but then \"A PhD in economics or a related quantitative field\" is listed as helpful. This creates a slight blur for me. I have solid graduate training and experience, but not a PhD. I might wonder if they *really* want a PhD and if my qualifications, while technically meeting the \"required,\" aren't quite what they're truly looking for. Making it explicitly clear that my graduate training is genuinely sufficient would prevent me from second-guessing myself and potentially self-selecting out.",
+        "role_summary": "Based on this job post, an Applied Economist at Acme would primarily focus on using data and research to help the company make better product and policy decisions.\n\nSpecifically, they would:\n*   **Design and lead studies:** This involves setting up experiments and quasi-experimental studies from start to finish to find credible causal evidence.\n*   **Analyze data:** They'd use statistical tools to analyze data from the marketplace and products.\n*   **Collaborate and influence:** They'd work closely with product and data science teams to ensure their findings are actually used to make decisions.\n*   **Communicate findings:** A key part of the role is explaining complex methods, the uncertainty of results, and recommendations clearly to people who aren't specialists.\n\nSuccess in this role would be judged quite directly, especially in the initial period. In the first six months, the employee would be expected to:\n*   **Deliver a decision-changing study:** This means completing at least one study that directly leads to a change in a product or policy decision.\n*   **Establish a reusable measurement design:** They would also need to create a measurement framework that can be used repeatedly, working with their product and data science colleagues.\n\nBeyond those initial milestones, ongoing success would involve consistently providing credible causal evidence and effectively translating it into actionable insights that guide Acme's strategic choices."
+      },
+      "persona_id": "near-fit",
+      "persona_name": "Near fit",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-10",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_not",
+        "decision_reason": "While I meet the qualifications for this Economist position, the job description raises significant concerns regarding the work environment. Phrases like \"rockstar economist,\" \"fast-paced environment,\" \"thrives under pressure,\" and \"work hard and play hard\" signal a potentially demanding culture with an emphasis on high pressure and an intense workload. My priority is finding a role with a more stable and manageable workload, and these signals suggest a potential mismatch with my expectations for work-life balance.",
+        "decisive_passages": [
+          "fast-paced environment",
+          "Other duties as assigned",
+          "We work hard and play hard"
+        ],
+        "missing_information": [
+          "Specific expectations regarding working hours and work-life balance",
+          "Detailed breakdown of day-to-day responsibilities and typical projects",
+          "Specifics of the compensation package, including salary range and benefits",
+          "How performance is measured and what constitutes success in this role",
+          "Team structure and who I would be reporting to"
+        ],
+        "perceived_fit": "mixed",
+        "post_clarity": "unclear",
+        "revision_suggestion": "The single change that would most improve this post for me would be to **remove the phrase \"Other duties as assigned.\"**\n\nFor someone like me, who prioritizes stability and a manageable workload, this phrase is a major red flag. It signals an undefined scope of work, which can easily lead to unpredictable demands and an unmanageable workload. I scrutinize missing process details, and this phrase is the epitome of a lack of clear boundaries and expectations for the role. Removing it would significantly reduce the perceived risk of scope creep and help me feel more confident that the role has a defined, manageable structure.",
+        "role_summary": "Based on this job post, it sounds like an Economist at Acme would be deeply involved in analyzing data using a variety of advanced statistical tools. Their main responsibility would be to uncover new and significant economic trends or understandings, which they call \"cutting-edge insights.\" They would then need to clearly communicate these complex findings to different groups within the company, and possibly external partners, while also managing those relationships effectively. The preference for experience in areas like marketplace, technology, consulting, and policy suggests they'd be applying their expertise to a broad range of strategic business problems. However, the \"other duties as assigned\" part makes me a bit cautious, as it implies the role could involve a wide array of tasks beyond what's explicitly stated, potentially making the workload less predictable.\n\nSuccess in this role appears to be judged on several demanding factors. First, the ability to quickly integrate into the team and immediately start producing those \"cutting-edge insights\" would be key. This \"cutting-edge\" aspect sounds like a high bar, implying a constant need for novel and impactful contributions, which isn't always easy to quantify or consistently deliver. Second, performing well under pressure and managing multiple stakeholders effectively would be crucial; the expectation to \"thrive under pressure\" suggests that maintaining high quality and productivity during stressful periods or tight deadlines is a core metric. Lastly, the \"we work hard\" culture statement strongly implies that a high level of dedication, effort, and output, potentially involving long hours, would be a significant measure of success. It seems like a role where being constantly innovative, resilient under stress, and highly productive are the main benchmarks, even if the specific metrics for what makes an insight truly \"cutting-edge\" aren't explicitly defined."
+      },
+      "persona_id": "risk-sensitive",
+      "persona_name": "Risk-sensitive candidate",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-11",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "probably_not",
+        "decision_reason": "While the core responsibilities align well with my experience, the ambitious goals for the first six months are a significant concern. Shipping a \"decision-changing study\" and establishing a \"reusable measurement design\" so quickly, alongside owning projects end-to-end, signals a potentially high-pressure environment and an unmanageable workload. My priority is a stable role with a manageable workload, and these expectations suggest a high risk of burnout, making me hesitant to apply.",
+        "decisive_passages": [
+          "Own experiments and quasi-experimental studies from design through recommendation",
+          "In your first six months, you will ship one decision-changing study and establish a reusable measurement design with product and data-science partners.",
+          "This is a United States remote role with quarterly travel."
+        ],
+        "missing_information": [
+          "Full compensation package (bonus, equity, benefits)",
+          "Typical workload and project volume beyond the initial 6 months",
+          "Team structure and reporting line, including other economists",
+          "Definition of 'decision-changing' for the 6-month deliverable",
+          "Process for project selection, prioritization, and data access"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "clear",
+        "revision_suggestion": "The single change that would most improve this post for me would be to **clarify the team structure and the specific support available for conducting these studies.**\n\nThe post mentions \"owning experiments\" and achieving a \"decision-changing study\" within six months. As someone who prioritizes a manageable workload and stability, I'd scrutinize what \"owning\" truly entails in terms of resources. Will I be the sole economist, building data pipelines and managing all aspects myself, or will I be part of a larger team with dedicated data engineering support and other economists to collaborate with? Understanding the team size and the division of labor would significantly reduce the perceived risk and provide a clearer picture of the expected workload.",
+        "role_summary": "Okay, based on this job post, here's how I'd describe it:\n\n**What this employee would do:**\nThis role is all about using data and rigorous analytical methods to help Acme make smarter decisions about its products and policies. Essentially, you'd be the one designing and conducting studies \u2013 both experiments and other types of analyses \u2013 to figure out cause-and-effect relationships within their marketplace and product data. This involves using appropriate statistical tools to analyze that data. A crucial part of the job is then taking those complex findings, explaining the methods used, any uncertainties, and clear recommendations to product leaders and other non-specialists, working closely with data science and product partners to ensure those insights actually lead to actionable decisions.\n\n**How success would be judged:**\nThe job post gives some pretty clear benchmarks for the first six months, which is helpful for understanding success. Primarily, you'd be judged on your ability to \"ship one decision-changing study.\" This means delivering a piece of research that directly influences a significant product or policy decision at the company. Beyond that immediate impact, success also involves establishing a \"reusable measurement design\" in collaboration with product and data-science partners. This suggests that you're not just doing one-off studies, but also building sustainable, repeatable frameworks for how the company measures and evaluates its initiatives going forward. So, it's about both delivering high-impact insights and contributing to the company's long-term analytical capabilities."
+      },
+      "persona_id": "risk-sensitive",
+      "persona_name": "Risk-sensitive candidate",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-12",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "probably_not",
+        "decision_reason": "The primary reason for my decision not to apply is the explicit requirement for a PhD in Economics from a top program. While I possess a PhD and extensive experience in causal inference, my degree is in Public Policy, which does not align with this specific prerequisite. I typically avoid roles that treat a particular academic pedigree as a non-negotiable hard requirement, as it suggests a very narrow scope for candidates.",
+        "decisive_passages": [
+          "PhD in Economics from a top program",
+          "Economist",
+          "Acme is seeking a rockstar economist"
+        ],
+        "missing_information": [
+          "How strictly the 'PhD in Economics from a top program' requirement is interpreted, given my Public Policy PhD",
+          "What specific types of 'cutting-edge insights' or projects the team works on, and how they leverage causal inference or experimental design",
+          "What the salary range, bonus structure, and benefits package are for this role",
+          "What the typical work-life balance is like, beyond 'work"
+        ],
+        "perceived_fit": "high",
+        "post_clarity": "unclear",
+        "revision_suggestion": "The single change that would most improve this post for a candidate like me would be to broaden the acceptable degree for the first qualification.\n\nSpecifically, changing \"PhD in Economics from a top program\" to something like \"PhD in Economics or a related quantitative field from a top program\" would make a significant difference. My PhD is in Public Policy, and my experience is six years using experiments and causal inference\u2014skills highly relevant to an \"Economist\" role focused on \"cutting-edge insights.\" The current wording makes it a non-starter for me, despite my strong fit with the other qualifications, because it treats a specific degree as a hard requirement rather than focusing on the underlying analytical capabilities.",
+        "role_summary": "Based on this job post, the employee would function as an \"Economist\" responsible for generating and delivering \"cutting-edge insights.\" This would involve deep dives into data, utilizing a variety of statistical packages to uncover actionable information. Given the preferred experience in marketplace, technology, consulting, and policy, it's likely these insights would inform strategic decisions or operational improvements within those domains. A significant part of the role would also involve effectively communicating these complex insights and managing relationships with various stakeholders.\n\nSuccess in this role would be judged primarily on the quality and impact of the \"cutting-edge insights\" delivered. The ability to perform well \"under pressure\" and \"hit the ground running\" suggests that speed and efficiency in producing these insights are also key metrics. Furthermore, \"outstanding communication and stakeholder-management skills\" are crucial, indicating that the ability to clearly articulate findings and influence others is vital for success. The \"rockstar\" framing and \"work hard and play hard\" culture imply that high performance, dedication, and a significant contribution to the team's goals would be expected and rewarded."
+      },
+      "persona_id": "policy-researcher",
+      "persona_name": "Applied policy researcher",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-13",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "I'm applying for this role because my six years of experience using experiments and causal inference perfectly align with the core responsibilities outlined. I meet every required qualification, from graduate training to expertise in statistical programming and explaining complex findings. What particularly appeals to me is that the job clearly values demonstrated skills over a specific academic pedigree, as an economics PhD is listed as helpful but not a hard requirement.",
+        "decisive_passages": [
+          "Help Acme make product and policy decisions with credible causal evidence.",
+          "Graduate training or equivalent applied research experience",
+          "A PhD in economics or a related quantitative field"
+        ],
+        "missing_information": [
+          "What is the typical academic background of team members in this role?",
+          "What specific types of product or policy decisions will I be influencing?",
+          "What does career progression look like for this role within Acme?",
+          "What are the expectations for the quarterly travel (e.g., duration, purpose)?",
+          "What specific statistical programming languages or tools are primarily used by the team?"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "The single change that would most improve this post for a candidate like me would be to **change the job title to something more inclusive than \"Applied Economist.\"**\n\nAs someone with a PhD in Public Policy and extensive experience in causal inference, I meet all the required qualifications and my degree falls under \"a related quantitative field\" in the helpful section. However, the title \"Applied Economist\" immediately makes me question if my specific academic background is truly what they're looking for, or if they'll ultimately prioritize candidates with an economics PhD, even if it's not a \"hard requirement.\"\n\nA title like \"Causal Inference Scientist\" or \"Research Scientist, Causal Inference\" would better reflect the skills and responsibilities outlined in the post, and immediately signal that candidates from diverse quantitative social science backgrounds (like Public Policy) are genuinely considered a strong fit, rather than just an afterthought. This would align much better with my preference to avoid roles that treat a specific academic pedigree as a de facto requirement.",
+        "role_summary": "Okay, based on this job description, it sounds like this role is all about bringing rigorous, evidence-based decision-making to Acme.\n\n**What this employee would do:**\nEssentially, this person would be an internal expert on understanding cause-and-effect. They'd be responsible for designing and carrying out studies \u2013 both controlled experiments and other analytical approaches \u2013 to figure out how different product or policy changes impact outcomes. This involves analyzing marketplace and product data using appropriate statistical tools. A really critical part of the job is then taking those complex research findings and translating them into clear, understandable recommendations for product leaders, working collaboratively with data science and product teams to make sure the insights actually lead to tangible decisions.\n\n**How success would be judged:**\nSuccess in this role seems to be measured by concrete impact and the establishment of repeatable processes. Specifically, within the first six months, the employee would be expected to:\n1.  Deliver at least one study whose findings directly lead to a change in a product or policy decision.\n2.  Collaborate with product and data science partners to create a standardized, reusable framework for measuring impact, which suggests establishing a lasting contribution to how Acme evaluates its initiatives."
+      },
+      "persona_id": "policy-researcher",
+      "persona_name": "Applied policy researcher",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-14",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "While I meet all the listed qualifications, including the PhD, relevant experience, and preferred background, the job description is too generic to compel an application. It lacks specific details regarding the role's scope, the types of projects, or the potential for decision authority and flexibility. Without clearer information on these aspects, it's difficult to assess if this opportunity would be a significant step up from my current position.",
+        "decisive_passages": [
+          "Other duties as assigned.",
+          "We work hard and play hard.",
+          "Competitive compensation."
+        ],
+        "missing_information": [
+          "Specific scope of work and responsibilities",
+          "Compensation details (salary range, equity, benefits)",
+          "Team structure and reporting line",
+          "Work-life balance expectations and flexibility",
+          "Level of decision authority and strategic impact"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "mixed",
+        "revision_suggestion": "The single change that would most improve this post for me would be to **clearly articulate the specific responsibilities and scope of the role.**\n\nAs someone currently employed in a similar field, I'm looking for a compelling reason to consider a move. The current post is heavy on buzzwords and generic descriptions of the ideal candidate (\"rockstar,\" \"thrives under pressure\") and the environment (\"fast-paced,\" \"world-class team\"), but it provides almost no information about what the economist would actually *do*.\n\nI need to understand:\n*   What specific problems would I be solving?\n*   What kind of projects would I lead or contribute to?\n*   What impact would my work have on the company?\n*   What level of decision authority or influence would I have?\n\nPhrases like \"deliver cutting-edge insights\" and \"other duties as assigned\" are too vague. To be enticed, I need to see a clear picture of the day-to-day work, the strategic challenges, and the potential for growth and contribution that would make this opportunity stand out from my current role. Without this clarity, even \"competitive compensation\" isn't enough to warrant serious consideration.",
+        "role_summary": "Based on the job post, an economist in this role would primarily be responsible for generating and providing advanced, novel insights. The emphasis on a \"fast-paced environment\" suggests that these insights would need to be produced efficiently and under demanding conditions. Beyond delivering these core insights, the role would also involve handling \"other duties as assigned,\" indicating a flexible and potentially broad scope of work.\n\nSuccess in this position would likely be judged on several key factors. Firstly, the quality and impact of the \"cutting-edge insights\" delivered would be paramount \u2013 how valuable, innovative, and actionable they are. Secondly, the ability to operate effectively and maintain high performance \"under pressure\" and in a \"fast-paced environment\" would be crucial. The expectation to \"hit the ground running\" implies that immediate productivity and significant contributions are anticipated. Furthermore, \"outstanding communication and stakeholder-management skills\" are highlighted, suggesting that the ability to effectively convey these insights and collaborate with others is critical for their adoption and overall impact. Finally, the phrase \"we work hard and play hard\" points to a culture where high levels of effort and demonstrable results are expected."
+      },
+      "persona_id": "passive-tech-economist",
+      "persona_name": "Passive technology economist",
+      "post_id": "original",
+      "post_label": "Original vague post",
+      "response_id": "original-vs-revised-response-15",
+      "study_id": "original-vs-revised"
+    },
+    {
+      "answers": {
+        "application_decision": "definitely_apply",
+        "decision_reason": "This role as an Applied Economist at Acme is a strong match for my seven years of experience designing marketplace experiments and advising product teams. I am particularly drawn to the clear scope and ownership, as the opportunity to \"own experiments... from design through recommendation\" and ship decision-changing studies offers the direct impact and decision authority I seek in my next role. The remote flexibility is also a significant plus.",
+        "decisive_passages": [
+          "Own experiments and quasi-experimental studies from design through recommendation",
+          "United States remote role with quarterly travel.",
+          "The base salary range is $155,000\u2013$205,000."
+        ],
+        "missing_information": [
+          "What is the total compensation package, including equity, bonuses, and benefits?",
+          "What are the specifics of the quarterly travel (duration, location, purpose)?",
+          "What is the level of decision authority or influence this role has on product strategy?",
+          "What is the team structure and who would this role report to?",
+          "What are the career growth opportunities for this role?"
+        ],
+        "perceived_fit": "very_high",
+        "post_clarity": "very_clear",
+        "revision_suggestion": "As someone with a PhD in Economics and seven years of experience designing marketplace experiments and advising product teams at a technology company, I would move only for clear scope, compensation, flexibility, and **decision authority**.\n\nThe post does a good job of outlining the scope of work, compensation range, and flexibility. It mentions \"owning experiments from design through recommendation\" and \"working with partners to turn findings into decisions",
+        "role_summary": "Based on this job post, an Applied Economist at Acme would primarily focus on using data and rigorous analytical methods to help the company make better product and policy decisions. They would be responsible for designing and executing experiments and quasi-experimental studies, analyzing marketplace and product data with appropriate statistical tools, and then translating those findings into actionable recommendations. A key part of the role involves collaborating with product and data science teams to ensure these insights are actually used to inform decisions, and clearly explaining complex methodologies and results to non-technical leaders.\n\nSuccess in this role would be judged quite concretely, especially in the initial phase. Within the first six months, the expectation is to deliver at least one study that directly leads to a change in a company decision. Additionally, establishing a reusable framework for measurement, in partnership with other teams, is a critical early success metric. More broadly, ongoing success would likely be measured by the consistent delivery of credible causal evidence that effectively guides product and policy strategy, and the ability to clearly communicate that evidence to drive informed decisions across the organization."
+      },
+      "persona_id": "passive-tech-economist",
+      "persona_name": "Passive technology economist",
+      "post_id": "revised",
+      "post_label": "Evidence-led revision",
+      "response_id": "original-vs-revised-response-16",
+      "study_id": "original-vs-revised"
+    }
+  ],
+  "study_id": "original-vs-revised",
+  "summary": {
+    "posts": [
+      {
+        "application_decisions": {
+          "definitely_apply": 1,
+          "definitely_not": 4,
+          "probably_apply": 2,
+          "probably_not": 1
+        },
+        "clarity": {
+          "mixed": 6,
+          "unclear": 2
+        },
+        "missing_information": [
+          "Specific job responsibilities and projects",
+          "Detailed compensation package (salary range, bonus, benefits)",
+          "Expected work-life balance and typical working hours",
+          "Team structure and who the role reports to",
+          "Location and work arrangement (remote, hybrid, or in-office)",
+          "Is the PhD requirement flexible, or is equivalent professional experience accepted?",
+          "What specific types of experience are considered 'relevant,' especially if gained through adjacent occupations or independent work?",
+          "Which specific statistical packages are considered 'major' for this role?",
+          "What does 'top program' mean for the PhD?",
+          "Can you describe the typical projects or challenges an Economist at Acme works on?",
+          "What are the specific day-to-day responsibilities and projects?",
+          "What exactly qualifies as 'relevant experience' for someone transitioning from an adjacent field?",
+          "Which specific statistical packages and software are used most frequently?",
+          "What is the team structure and who would I be reporting to?",
+          "Are there opportunities for professional development or training to bridge any skill gaps?",
+          "Specific compensation range or benefits package",
+          "Detailed scope of responsibilities and typical projects",
+          "Information on work-life balance expectations or remote work flexibility",
+          "Details about the team structure and who the role reports to",
+          "Specifics about the company's industry, products, or mission",
+          "Specific expectations regarding working hours and work-life balance",
+          "Detailed breakdown of day-to-day responsibilities and typical projects",
+          "Specifics of the compensation package, including salary range and benefits",
+          "How performance is measured and what constitutes success in this role",
+          "Team structure and who I would be reporting to",
+          "How strictly the 'PhD in Economics from a top program' requirement is interpreted, given my Public Policy PhD",
+          "What specific types of 'cutting-edge insights' or projects the team works on, and how they leverage causal inference or experimental design",
+          "What the salary range, bonus structure, and benefits package are for this role",
+          "What the typical work-life balance is like, beyond 'work",
+          "Specific scope of work and responsibilities",
+          "Compensation details (salary range, equity, benefits)",
+          "Team structure and reporting line",
+          "Work-life balance expectations and flexibility",
+          "Level of decision authority and strategic impact"
+        ],
+        "positive_application_rate": 0.375,
+        "post_id": "original",
+        "post_label": "Original vague post",
+        "responses": 8,
+        "revision_suggestions": [
+          "As someone currently employed in my field, I'm looking for a clear improvement over my current role. The single change that would most improve this post for me would be **including a specific salary range.**\n\nThe post mentions \"competitive compensation,\" but that's very vague. For me to consider moving from my current stable position, I need to know if the compensation represents a clear step up or at least meets my expectations for a \"rockstar\" economist with my level of experience and qualifications. A concrete salary range would immediately tell me if this opportunity is worth exploring further as a potential improvement to my career.",
+          "The single change that would most improve this post for me would be to clarify the \"PhD in Economics from a top program\" requirement.\n\nAs someone who has built relevant skills through an adjacent occupation and independent work, I can perform the work, but I lack that specific conventional credential. Adding a phrase like \"or equivalent practical experience\" to that qualification would make a huge difference. It would signal that the company is open to candidates like me who have demonstrated the necessary expertise through alternative paths, rather than strictly adhering to a traditional academic background. Without that flexibility, it's hard to tell if my experience would even be considered.",
+          "The most impactful change for me would be to **add a clear section outlining the specific responsibilities and day-to-day tasks of the role.**\n\nAs someone moving from an adjacent field, it's hard to tell if my transferable skills are a good fit when the post only mentions \"deliver cutting-edge insights\" and \"other duties as assigned.\" Knowing what the actual work involves would help me understand how my experience applies and if I could be trained for specific aspects, making the \"relevant experience\" and \"hit the ground running\" requirements much clearer.",
+          "As a passive candidate, I'm not actively looking, so I'd need a very compelling reason to consider a new role. The single change that would most improve this post for me would be to **include a specific salary range**.\n\n\"Competitive compensation\" is too vague. To make a move, I need to know if the compensation is truly compelling and credible, and a concrete range would immediately tell me if this opportunity is worth exploring further. Without it, there's little incentive for me to engage.",
+          "The single change that would most improve this post for a candidate like me would be to add a clarifying sentence about the preferred qualifications.\n\nSpecifically, after the line \"Marketplace, technology, consulting, and policy experience preferred,\" I would add: \"**We encourage applications from candidates who demonstrate strong experience in some, but not necessarily all, of these preferred areas.**\"\n\nAs someone who meets all the",
+          "The single change that would most improve this post for me would be to **remove the phrase \"Other duties as assigned.\"**\n\nFor someone like me, who prioritizes stability and a manageable workload, this phrase is a major red flag. It signals an undefined scope of work, which can easily lead to unpredictable demands and an unmanageable workload. I scrutinize missing process details, and this phrase is the epitome of a lack of clear boundaries and expectations for the role. Removing it would significantly reduce the perceived risk of scope creep and help me feel more confident that the role has a defined, manageable structure.",
+          "The single change that would most improve this post for a candidate like me would be to broaden the acceptable degree for the first qualification.\n\nSpecifically, changing \"PhD in Economics from a top program\" to something like \"PhD in Economics or a related quantitative field from a top program\" would make a significant difference. My PhD is in Public Policy, and my experience is six years using experiments and causal inference\u2014skills highly relevant to an \"Economist\" role focused on \"cutting-edge insights.\" The current wording makes it a non-starter for me, despite my strong fit with the other qualifications, because it treats a specific degree as a hard requirement rather than focusing on the underlying analytical capabilities.",
+          "The single change that would most improve this post for me would be to **clearly articulate the specific responsibilities and scope of the role.**\n\nAs someone currently employed in a similar field, I'm looking for a compelling reason to consider a move. The current post is heavy on buzzwords and generic descriptions of the ideal candidate (\"rockstar,\" \"thrives under pressure\") and the environment (\"fast-paced,\" \"world-class team\"), but it provides almost no information about what the economist would actually *do*.\n\nI need to understand:\n*   What specific problems would I be solving?\n*   What kind of projects would I lead or contribute to?\n*   What impact would my work have on the company?\n*   What level of decision authority or influence would I have?\n\nPhrases like \"deliver cutting-edge insights\" and \"other duties as assigned\" are too vague. To be enticed, I need to see a clear picture of the day-to-day work, the strategic challenges, and the potential for growth and contribution that would make this opportunity stand out from my current role. Without this clarity, even \"competitive compensation\" isn't enough to warrant serious consideration."
+        ]
+      },
+      {
+        "application_decisions": {
+          "definitely_apply": 6,
+          "probably_apply": 1,
+          "probably_not": 1
+        },
+        "clarity": {
+          "clear": 1,
+          "very_clear": 7
+        },
+        "missing_information": [
+          "Full compensation package (beyond base salary)",
+          "Team structure and reporting line",
+          "Opportunities for career growth and advancement",
+          "Company culture and work-life balance",
+          "Specific technologies and tools used",
+          "What specific types of projects or experiences would be considered 'equivalent applied research experience'?",
+          "How will my 'equivalent applied research experience' be evaluated during the hiring process?",
+          "What are the common backgrounds or career paths of current Applied Economists at Acme?",
+          "Are there opportunities for mentorship or professional development for team members?",
+          "What are the primary programming languages or tools used for statistical analysis?",
+          "Team structure and mentorship for new hires",
+          "Specific technologies and tools used for analysis",
+          "Onboarding or training for marketplace/tech product domain knowledge",
+          "Examples of successful 'equivalent applied research experience' backgrounds",
+          "Opportunities for career growth and professional development",
+          "Total compensation package (equity, bonus, benefits)",
+          "Team structure and reporting line",
+          "Opportunities for career growth and advancement",
+          "Company culture and work-life balance expectations",
+          "Specific details about Acme's products or marketplace",
+          "What constitutes 'equivalent applied research experience'?",
+          "How heavily are the 'helpful, not required' qualifications weighted?",
+          "What are the specifics of the quarterly travel (duration, location, purpose)?",
+          "What is the team structure for economists or the data science team I'd join?",
+          "What are the opportunities for career growth or advancement?",
+          "Full compensation package (bonus, equity, benefits)",
+          "Typical workload and project volume beyond the initial 6 months",
+          "Team structure and reporting line, including other economists",
+          "Definition of 'decision-changing' for the 6-month deliverable",
+          "Process for project selection, prioritization, and data access",
+          "What is the typical academic background of team members in this role?",
+          "What specific types of product or policy decisions will I be influencing?",
+          "What does career progression look like for this role within Acme?",
+          "What are the expectations for the quarterly travel (e.g., duration, purpose)?",
+          "What specific statistical programming languages or tools are primarily used by the team?",
+          "What is the total compensation package, including equity, bonuses, and benefits?",
+          "What are the specifics of the quarterly travel (duration, location, purpose)?",
+          "What is the level of decision authority or influence this role has on product strategy?",
+          "What is the team structure and who would this role report to?",
+          "What are the career growth opportunities for this role?"
+        ],
+        "positive_application_rate": 0.875,
+        "post_id": "revised",
+        "post_label": "Evidence-led revision",
+        "responses": 8,
+        "revision_suggestions": [
+          "As someone currently employed in this occupation and looking for a clear improvement, I'd most appreciate a section detailing the **team culture and how economists collaborate with product and data science partners**.\n\nThe post clearly outlines the tasks, expectations, and compensation, which is great. However, for a selective candidate like me, understanding the day-to-day working environment, the level of intellectual support, and the specific dynamics of cross-functional collaboration would be key to seeing if this role offers a *better* fit and a more fulfilling experience than my current position. It would help me envision myself thriving within Acme's specific context.",
+          "The post does a good job of mentioning \"equivalent applied research experience\" as an alternative to graduate training, which is really encouraging for someone like me who's built skills through other avenues. However, it would be even more helpful if they could offer a little more detail or examples of what that \"equivalent experience\" looks like.\n\nFor instance, are they looking for a certain number of years in a specific type of role, a portfolio of independent projects demonstrating causal inference, or something else entirely? Knowing what specific kinds of non-traditional experience they value would help me better understand if my background truly aligns with their requirements.",
+          "The single change that would most improve this post for me would be to rephrase the \"Helpful, not required\" section regarding the PhD.\n\nInstead of:\n\"Helpful, not required\n- A PhD in economics or a related quantitative field\"\n\nI would change it to:\n\"Helpful, not required\n- Demonstrated deep expertise in advanced quantitative methods, often gained through a PhD",
+          "For a candidate like me, who is employed and not actively searching, the single change that would most improve this post would be to **include details about the full compensation package, beyond just the base salary range.**\n\nWhile the base salary range is provided ($155,000\u2013$205,000), for someone to consider leaving a current, stable role, understanding the total compensation picture is crucial. This would include information on equity grants, bonuses, and key benefits. This level of transparency would make the compensation aspect truly \"compelling and credible,\" allowing me to properly evaluate the overall value of the opportunity.",
+          "As someone who meets the required qualifications but misses one preferred one, and tends to self-select out when criteria are blurred, the single change that would most improve this post for me is to **clarify that meeting the 'graduate training or equivalent applied research experience' requirement is sufficient, even without a PhD.**\n\nRight now, \"Graduate training or equivalent applied research experience\" is listed as required, but then \"A PhD in economics or a related quantitative field\" is listed as helpful. This creates a slight blur for me. I have solid graduate training and experience, but not a PhD. I might wonder if they *really* want a PhD and if my qualifications, while technically meeting the \"required,\" aren't quite what they're truly looking for. Making it explicitly clear that my graduate training is genuinely sufficient would prevent me from second-guessing myself and potentially self-selecting out.",
+          "The single change that would most improve this post for me would be to **clarify the team structure and the specific support available for conducting these studies.**\n\nThe post mentions \"owning experiments\" and achieving a \"decision-changing study\" within six months. As someone who prioritizes a manageable workload and stability, I'd scrutinize what \"owning\" truly entails in terms of resources. Will I be the sole economist, building data pipelines and managing all aspects myself, or will I be part of a larger team with dedicated data engineering support and other economists to collaborate with? Understanding the team size and the division of labor would significantly reduce the perceived risk and provide a clearer picture of the expected workload.",
+          "The single change that would most improve this post for a candidate like me would be to **change the job title to something more inclusive than \"Applied Economist.\"**\n\nAs someone with a PhD in Public Policy and extensive experience in causal inference, I meet all the required qualifications and my degree falls under \"a related quantitative field\" in the helpful section. However, the title \"Applied Economist\" immediately makes me question if my specific academic background is truly what they're looking for, or if they'll ultimately prioritize candidates with an economics PhD, even if it's not a \"hard requirement.\"\n\nA title like \"Causal Inference Scientist\" or \"Research Scientist, Causal Inference\" would better reflect the skills and responsibilities outlined in the post, and immediately signal that candidates from diverse quantitative social science backgrounds (like Public Policy) are genuinely considered a strong fit, rather than just an afterthought. This would align much better with my preference to avoid roles that treat a specific academic pedigree as a de facto requirement.",
+          "As someone with a PhD in Economics and seven years of experience designing marketplace experiments and advising product teams at a technology company, I would move only for clear scope, compensation, flexibility, and **decision authority**.\n\nThe post does a good job of outlining the scope of work, compensation range, and flexibility. It mentions \"owning experiments from design through recommendation\" and \"working with partners to turn findings into decisions"
+        ]
+      }
+    ],
+    "ranking": [
+      "revised",
+      "original"
+    ]
+  }
+}

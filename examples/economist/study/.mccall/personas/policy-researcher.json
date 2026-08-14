@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-08-14T11:49:36.948640+00:00",
+  "id": "policy-researcher",
+  "name": "Applied policy researcher",
+  "source_note": "Stress-test persona authored from the role requirements",
+  "source_type": "manual",
+  "traits": {
+    "career_situation": "Public-policy researcher considering industry",
+    "decision_style": "Avoids roles that treat pedigree as a hard requirement",
+    "education": "PhD in Public Policy",
+    "experience": "Six years using experiments and causal inference",
+    "fit": "Meets every required qualification but not the preferred economics PhD"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-08-14T11:49:36.924373+00:00",
+  "id": "near-fit",
+  "name": "Near fit",
+  "source_note": "McCall broad-panel preset; not observed applicant data",
+  "source_type": "synthetic",
+  "traits": {
+    "career_situation": "Active job seeker in the occupation",
+    "decision_style": "May self-select out when preferred and required criteria are blurred",
+    "fit": "Meets required qualifications but misses one preferred qualification"
+  }
+}

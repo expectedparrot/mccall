@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-08-14T11:49:36.924438+00:00",
+  "id": "risk-sensitive",
+  "name": "Risk-sensitive candidate",
+  "source_note": "McCall broad-panel preset; not observed applicant data",
+  "source_type": "synthetic",
+  "traits": {
+    "career_situation": "Considering a move but prioritizes stability and manageable workload",
+    "decision_style": "Scrutinizes vague culture language, workload signals, and missing process details",
+    "fit": "Qualified"
+  }
+}

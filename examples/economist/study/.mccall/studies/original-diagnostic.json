@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-08-14T11:49:45.083809+00:00",
+  "expected_results": 8,
+  "id": "original-diagnostic",
+  "jobs_commit": "9aadd94a3cbaf7a165bd3137f2118c823e0fb501",
+  "jobs_path": "/Users/johnhorton/tools/ep/mccall/examples/economist/study/original-diagnostic.jobs.ep",
+  "panel_id": "broad",
+  "persona_ids": [
+    "conventional-fit",
+    "nontraditional-fit",
+    "career-changer",
+    "passive-candidate",
+    "near-fit",
+    "risk-sensitive",
+    "policy-researcher",
+    "passive-tech-economist"
+  ],
+  "post_ids": [
+    "original"
+  ],
+  "role_id": "applied-economist"
+}

@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-08-14T11:49:36.923913+00:00",
+  "id": "conventional-fit",
+  "name": "Conventional strong fit",
+  "source_note": "McCall broad-panel preset; not observed applicant data",
+  "source_type": "synthetic",
+  "traits": {
+    "career_situation": "Currently employed in the same occupation",
+    "decision_style": "Selective; needs a clear improvement over the current role",
+    "fit": "Meets all required qualifications and most preferred qualifications"
+  }
+}

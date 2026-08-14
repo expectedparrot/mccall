@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-08-14T11:49:36.924228+00:00",
+  "id": "career-changer",
+  "name": "Career changer",
+  "source_note": "McCall broad-panel preset; not observed applicant data",
+  "source_type": "synthetic",
+  "traits": {
+    "career_situation": "Moving from an adjacent field",
+    "decision_style": "Needs responsibilities and trainable requirements to be explicit",
+    "fit": "Has transferable skills but limited title-matched experience"
+  }
+}

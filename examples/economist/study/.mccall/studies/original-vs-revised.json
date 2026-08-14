@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-08-14T11:51:11.352754+00:00",
+  "expected_results": 16,
+  "id": "original-vs-revised",
+  "jobs_commit": "d36de82b2247de3c98afa6063c920a5a33f4b0a5",
+  "jobs_path": "/Users/johnhorton/tools/ep/mccall/examples/economist/study/original-vs-revised.jobs.ep",
+  "panel_id": "broad",
+  "persona_ids": [
+    "conventional-fit",
+    "nontraditional-fit",
+    "career-changer",
+    "passive-candidate",
+    "near-fit",
+    "risk-sensitive",
+    "policy-researcher",
+    "passive-tech-economist"
+  ],
+  "post_ids": [
+    "original",
+    "revised"
+  ],
+  "role_id": "applied-economist"
+}
