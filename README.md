@@ -1,5 +1,9 @@
 # McCall
 
+<p align="center">
+  <img src="assets/mccall-job-post-artwork.png" width="900" alt="An Expected Parrot reviewing a help-wanted advertisement with a red pencil">
+</p>
+
 McCall is a local-first CLI for testing job posts with simulated candidate panels. It builds portable EDSL studies, preserves the provenance of every persona and post, and compares multiple advertisements using the same experimental design.
 
 [Read the worked economist job-post tutorial](https://expectedparrot.github.io/mccall/).
