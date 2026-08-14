@@ -2,7 +2,7 @@
 
 McCall is a local-first CLI for testing job posts with simulated candidate panels. It builds portable EDSL studies, preserves the provenance of every persona and post, and compares multiple advertisements using the same experimental design.
 
-[Read the worked economist job-post tutorial](docs/index.html).
+[Read the worked economist job-post tutorial](https://expectedparrot.github.io/mccall/).
 
 Synthetic responses are diagnostic evidence. They are not measurements of real applicant behavior, representative labor-market estimates, or legal compliance findings.
 

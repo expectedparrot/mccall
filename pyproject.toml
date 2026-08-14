@@ -18,6 +18,11 @@ dev = ["pytest>=8", "ruff>=0.6"]
 [project.scripts]
 mccall = "mccall.cli:main"
 
+[project.urls]
+Homepage = "https://expectedparrot.github.io/mccall/"
+Documentation = "https://expectedparrot.github.io/mccall/"
+Repository = "https://github.com/expectedparrot/mccall"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/mccall"]
 
