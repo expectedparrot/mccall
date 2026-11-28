@@ -113,3 +113,18 @@ def test_study_output_option_is_public() -> None:
         "--id", "diagnostic", "--output", "jobs/diagnostic.jobs.ep",
     ])
     assert args.output == "jobs/diagnostic.jobs.ep"
+
+
+def test_next_follows_saved_role_and_posts(tmp_path, monkeypatch, capsys):
+    monkeypatch.chdir(tmp_path)
+    def recommendation():
+        assert main(["next"]) == 0
+        return output(capsys)["next_command"]
+
+    assert recommendation() == "mccall init PATH"
+    assert main(["init", "."]) == 0
+    output(capsys)
+    assert recommendation() == "mccall role import ROLE.json"
+    assert main(["role", "set", "--title", "Engineer"]) == 0
+    output(capsys)
+    assert recommendation().startswith("mccall post add")

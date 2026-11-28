@@ -10,7 +10,7 @@ McCall is a local-first CLI for testing job posts with simulated candidate panel
 
 Synthetic responses are diagnostic evidence. They are not measurements of real applicant behavior, representative labor-market estimates, or legal compliance findings.
 
-Planning a study with McCall? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+Run `mccall guide` for the workflow and `mccall next` in the project directory for the next step.
 
 ## Quick start
 

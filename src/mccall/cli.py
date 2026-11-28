@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import shlex
 import sys
+from importlib.metadata import metadata
 from pathlib import Path
 from typing import Any
 
@@ -23,6 +25,42 @@ def read_object(path: Path) -> dict[str, Any]:
     if not isinstance(value, dict):
         raise McCallError("invalid_input", f"Expected a JSON object in {path}.")
     return value
+
+
+def cmd_guide(args: argparse.Namespace) -> dict[str, Any]:
+    return {"ok": True, "command": "guide", "markdown": metadata("mccall")["Description"]}
+
+
+def cmd_next(args: argparse.Namespace) -> dict[str, Any]:
+    try:
+        store = Store.open()
+    except McCallError as exc:
+        if exc.code != "project_not_found":
+            raise
+        return {"ok": True, "command": "next", "next_command": "mccall init PATH"}
+    if not role_path(store).is_file():
+        recommendation = "mccall role import ROLE.json"
+    elif not store.records("posts"):
+        recommendation = "mccall post add POST.md --label LABEL"
+    elif not store.records("panels"):
+        recommendation = "mccall panel preset broad"
+    else:
+        studies = store.records("studies")
+        if not studies:
+            recommendation = shlex.join(["mccall", "study", "build", "--panel", store.records("panels")[0]["id"]])
+        else:
+            for study in studies:
+                sid = study["id"]
+                if not (store.base / "results" / f"{sid}.json").exists():
+                    return {"ok": True, "command": "next", "study": sid, "jobs_path": study["jobs_path"],
+                            "next_command": shlex.join(["mccall", "results", "ingest", "RESULTS.ep", "--study", sid]),
+                            "reason": "Run the saved job through ep and supply the resulting Results file."}
+                if not (store.base / "reports" / f"{sid}.md").exists():
+                    recommendation = shlex.join(["mccall", "report", "build", "--study", sid])
+                    break
+            else:
+                return {"ok": True, "command": "next", "complete": True, "reports_dir": str(store.base / "reports")}
+    return {"ok": True, "command": "next", "next_command": recommendation}
 
 
 def cmd_init(args: argparse.Namespace) -> dict[str, Any]:
@@ -326,6 +364,8 @@ def parser() -> argparse.ArgumentParser:
     root = argparse.ArgumentParser(prog="mccall", description="Test job posts with auditable AI simulations.")
     root.add_argument("--version", action="version", version=__version__)
     commands = root.add_subparsers(dest="group", required=True)
+    commands.add_parser("guide", help="Read the package workflow.").set_defaults(handler=cmd_guide)
+    commands.add_parser("next", help="Suggest a step for this study.").set_defaults(handler=cmd_next)
     init = commands.add_parser("init")
     init.add_argument("path")
     init.add_argument("--name")
